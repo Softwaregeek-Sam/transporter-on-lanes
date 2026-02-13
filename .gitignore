@@ -1,0 +1,24 @@
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings
+
+# OS
+.DS_Store
+
+# H2 database files (if you switch to file-based later)
+*.mv.db
+*.trace.db
+
+# Spring generated
+HELP.md
